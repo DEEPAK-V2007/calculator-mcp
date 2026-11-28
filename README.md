@@ -33,7 +33,7 @@ This server provides six tools:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/calculator-mcp.git
+git clone https://github.com/DEEPAK-V2007/calculator-mcp.git 
 ```
 
 ### 2. Open the project
